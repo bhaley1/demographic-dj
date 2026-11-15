@@ -1,4 +1,4 @@
-GLOBAL TOP 40 — Nov 08, 2026
+GLOBAL TOP 40 — Nov 15, 2026
 Ranked by number of countries charting (68 countries, equal weighting)
 Powered by Last.fm
 ============================================================
@@ -7,55 +7,55 @@ Powered by Last.fm
     Countries: 52  |  https://open.spotify.com/search/Nicole%20Kidman%20AD%C3%89LA
 
  2. ADÉLA — Ain't In LA
-    Countries: 38  |  https://open.spotify.com/search/Ain%27t%20In%20LA%20AD%C3%89LA
+    Countries: 36  |  https://open.spotify.com/search/Ain%27t%20In%20LA%20AD%C3%89LA
 
- 3. Tate McRae — Housewife
-    Countries: 30  |  https://open.spotify.com/search/Housewife%20Tate%20McRae
+ 3. Olivia Rodrigo — the cure
+    Countries: 30  |  https://open.spotify.com/search/the%20cure%20Olivia%20Rodrigo
 
- 4. Olivia Rodrigo — the cure
-    Countries: 28  |  https://open.spotify.com/search/the%20cure%20Olivia%20Rodrigo
+ 4. Tate McRae — Housewife
+    Countries: 17  |  https://open.spotify.com/search/Housewife%20Tate%20McRae
 
- 5. Olivia Rodrigo — expectations (feat. Chappell Roan)
-    Countries: 21  |  https://open.spotify.com/search/expectations%20%28feat.%20Chappell%20Roan%29%20Olivia%20Rodrigo
+ 5. Olivia Rodrigo — stupid song
+    Countries: 14  |  https://open.spotify.com/search/stupid%20song%20Olivia%20Rodrigo
 
  6. Malcolm Todd — Earrings
     Countries: 12  |  https://open.spotify.com/search/Earrings%20Malcolm%20Todd
 
  7. Fontaines D.C. — Marianne
-    Countries: 11  |  https://open.spotify.com/search/Marianne%20Fontaines%20D.C.
+    Countries: 8  |  https://open.spotify.com/search/Marianne%20Fontaines%20D.C.
 
- 8. Olivia Rodrigo — stupid song
-    Countries: 8  |  https://open.spotify.com/search/stupid%20song%20Olivia%20Rodrigo
-
- 9. Fontaines D.C. — Japan
-    Countries: 8  |  https://open.spotify.com/search/Japan%20Fontaines%20D.C.
-
-10. KAROL G — BbY WOW
-    Countries: 8  |  https://open.spotify.com/search/BbY%20WOW%20KAROL%20G
-
-11. BTS — SWIM
+ 8. BTS — SWIM
     Countries: 8  |  https://open.spotify.com/search/SWIM%20BTS
 
-12. ILLIT — You’re Under Arrest
-    Countries: 6  |  https://open.spotify.com/search/You%E2%80%99re%20Under%20Arrest%20ILLIT
+ 9. bôa — Duvet
+    Countries: 7  |  https://open.spotify.com/search/Duvet%20b%C3%B4a
 
-13. BTS — Hooligan
+10. KAROL G — BbY WOW
+    Countries: 7  |  https://open.spotify.com/search/BbY%20WOW%20KAROL%20G
+
+11. Slayyyter — hey boyyy
+    Countries: 7  |  https://open.spotify.com/search/hey%20boyyy%20Slayyyter
+
+12. Panchiko — D>E>A>T>H>M>E>T>A>L
+    Countries: 6  |  https://open.spotify.com/search/D%3EE%3EA%3ET%3EH%3EM%3EE%3ET%3EA%3EL%20Panchiko
+
+13. Radiohead — Creep
+    Countries: 6  |  https://open.spotify.com/search/Creep%20Radiohead
+
+14. BTS — Hooligan
     Countries: 6  |  https://open.spotify.com/search/Hooligan%20BTS
 
-14. BTS — Body to Body
+15. BTS — Body to Body
     Countries: 5  |  https://open.spotify.com/search/Body%20to%20Body%20BTS
 
-15. Panchiko — D>E>A>T>H>M>E>T>A>L
-    Countries: 4  |  https://open.spotify.com/search/D%3EE%3EA%3ET%3EH%3EM%3EE%3ET%3EA%3EL%20Panchiko
-
-16. The Neighbourhood — Sweater Weather
-    Countries: 4  |  https://open.spotify.com/search/Sweater%20Weather%20The%20Neighbourhood
+16. The Killers — Mr. Brightside
+    Countries: 3  |  https://open.spotify.com/search/Mr.%20Brightside%20The%20Killers
 
 17. Tame Impala — Loser
-    Countries: 4  |  https://open.spotify.com/search/Loser%20Tame%20Impala
+    Countries: 3  |  https://open.spotify.com/search/Loser%20Tame%20Impala
 
-18. Fontaines D.C. — Mimesis
-    Countries: 3  |  https://open.spotify.com/search/Mimesis%20Fontaines%20D.C.
+18. Fontaines D.C. — Japan
+    Countries: 3  |  https://open.spotify.com/search/Japan%20Fontaines%20D.C.
 
 19. BTS — 2.0
     Countries: 3  |  https://open.spotify.com/search/2.0%20BTS
@@ -63,62 +63,62 @@ Powered by Last.fm
 20. The Neighbourhood — Reflections
     Countries: 3  |  https://open.spotify.com/search/Reflections%20The%20Neighbourhood
 
-21. bôa — Duvet
-    Countries: 3  |  https://open.spotify.com/search/Duvet%20b%C3%B4a
+21. The Neighbourhood — Sweater Weather
+    Countries: 3  |  https://open.spotify.com/search/Sweater%20Weather%20The%20Neighbourhood
 
-22. Fontaines D.C. — Where Is Gone?
+22. Radiohead — Let Down
+    Countries: 3  |  https://open.spotify.com/search/Let%20Down%20Radiohead
+
+23. Arctic Monkeys — 505
+    Countries: 3  |  https://open.spotify.com/search/505%20Arctic%20Monkeys
+
+24. Childish Gambino — LES
+    Countries: 3  |  https://open.spotify.com/search/LES%20Childish%20Gambino
+
+25. Olivia Rodrigo — expectations (feat. Chappell Roan)
+    Countries: 2  |  https://open.spotify.com/search/expectations%20%28feat.%20Chappell%20Roan%29%20Olivia%20Rodrigo
+
+26. Fontaines D.C. — Mimesis
+    Countries: 2  |  https://open.spotify.com/search/Mimesis%20Fontaines%20D.C.
+
+27. Fontaines D.C. — Where Is Gone?
     Countries: 2  |  https://open.spotify.com/search/Where%20Is%20Gone%3F%20Fontaines%20D.C.
 
-23. Radiohead — Creep
-    Countries: 2  |  https://open.spotify.com/search/Creep%20Radiohead
+28. Fontaines D.C. — I Love You
+    Countries: 2  |  https://open.spotify.com/search/I%20Love%20You%20Fontaines%20D.C.
 
-24. Queens of the Stone Age — Run Away From the Mob
-    Countries: 2  |  https://open.spotify.com/search/Run%20Away%20From%20the%20Mob%20Queens%20of%20the%20Stone%20Age
+29. The 1975 — About You
+    Countries: 2  |  https://open.spotify.com/search/About%20You%20The%201975
 
-25. Radiohead — Let Down
-    Countries: 2  |  https://open.spotify.com/search/Let%20Down%20Radiohead
+30. The Marías — No One Noticed
+    Countries: 2  |  https://open.spotify.com/search/No%20One%20Noticed%20The%20Mar%C3%ADas
 
-26. The Marías — Sienna
-    Countries: 2  |  https://open.spotify.com/search/Sienna%20The%20Mar%C3%ADas
+31. BTS — NORMAL
+    Countries: 2  |  https://open.spotify.com/search/NORMAL%20BTS
 
-27. BTS — FYA
-    Countries: 2  |  https://open.spotify.com/search/FYA%20BTS
+32. BTS — Aliens
+    Countries: 2  |  https://open.spotify.com/search/Aliens%20BTS
 
-28. Blaqbonez — IKEBE 3000
-    Countries: 2  |  https://open.spotify.com/search/IKEBE%203000%20Blaqbonez
+33. Slowdive — When the Sun Hits
+    Countries: 2  |  https://open.spotify.com/search/When%20the%20Sun%20Hits%20Slowdive
 
-29. BTS — Like Animals
-    Countries: 2  |  https://open.spotify.com/search/Like%20Animals%20BTS
+34. Future — Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)
+    Countries: 2  |  https://open.spotify.com/search/Ya%20Hit%20%28feat.%20Drake%2C%20Travis%20Scott%20%26%20Loe%20Shimmy%29%20Future
 
-30. Kid Yugi — Sentire La Musica
+35. Clairo — Bags
+    Countries: 1  |  https://open.spotify.com/search/Bags%20Clairo
+
+36. Kid Yugi — Sentire La Musica
     Countries: 1  |  https://open.spotify.com/search/Sentire%20La%20Musica%20Kid%20Yugi
 
-31. Kid Yugi — DISOBBEDIRE! (feat. 18K)
-    Countries: 1  |  https://open.spotify.com/search/DISOBBEDIRE%21%20%28feat.%2018K%29%20Kid%20Yugi
-
-32. Tony Boy — Sparisci
+37. Tony Boy — Sparisci
     Countries: 1  |  https://open.spotify.com/search/Sparisci%20Tony%20Boy
 
-33. Kid Yugi — Stratos
-    Countries: 1  |  https://open.spotify.com/search/Stratos%20Kid%20Yugi
+38. Kid Yugi — DISOBBEDIRE! (feat. 18K)
+    Countries: 1  |  https://open.spotify.com/search/DISOBBEDIRE%21%20%28feat.%2018K%29%20Kid%20Yugi
 
-34. C. Tangana — Milko Freestyle
-    Countries: 1  |  https://open.spotify.com/search/Milko%20Freestyle%20C.%20Tangana
+39. 18K — Buttare, buttare (feat. Latrelle)
+    Countries: 1  |  https://open.spotify.com/search/Buttare%2C%20buttare%20%28feat.%20Latrelle%29%2018K
 
-35. louna0nline — m0ti0n
-    Countries: 1  |  https://open.spotify.com/search/m0ti0n%20louna0nline
-
-36. louna0nline — oikees
-    Countries: 1  |  https://open.spotify.com/search/oikees%20louna0nline
-
-37. louna0nline — kevät tulee kun sä palaat
-    Countries: 1  |  https://open.spotify.com/search/kev%C3%A4t%20tulee%20kun%20s%C3%A4%20palaat%20louna0nline
-
-38. louna0nline — 3310
-    Countries: 1  |  https://open.spotify.com/search/3310%20louna0nline
-
-39. louna0nline — katana
-    Countries: 1  |  https://open.spotify.com/search/katana%20louna0nline
-
-40. Bom — BAILAR O MORIR
-    Countries: 1  |  https://open.spotify.com/search/BAILAR%20O%20MORIR%20Bom
+40. Fontaines D.C. — Six Shot Morning
+    Countries: 1  |  https://open.spotify.com/search/Six%20Shot%20Morning%20Fontaines%20D.C.
